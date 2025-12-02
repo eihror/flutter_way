@@ -1,4 +1,5 @@
 {
   "@@locale": "pt_BR",
-  "helloWorld": "Olá Mundo!"
+  "helloWorld": "Olá Mundo!",
+  "postListEmpty": "Nenhum post encontrado!"
 }

@@ -1,5 +1,6 @@
 {
   "pt": [
-    "helloWorld"
+    "helloWorld",
+    "postListEmpty"
   ]
 }

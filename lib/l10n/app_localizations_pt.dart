@@ -13,6 +13,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get helloWorld => 'Hello World!';
+
+  @override
+  String get postListEmpty => 'Any post found!';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -21,4 +24,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get helloWorld => 'Olá Mundo!';
+
+  @override
+  String get postListEmpty => 'Nenhum post encontrado!';
 }
